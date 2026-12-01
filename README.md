@@ -24,6 +24,13 @@ I care especially about workflows that remain understandable after automation: i
 - 🔎 Building evidence-traceable agent workflows
 - 🐍 Using Python to create practical research tools
 
+## Education
+
+### Zhengzhou University
+
+- **Graduate Studies, Computer Science and Technology** · 2026–Present
+- **Undergraduate Studies, Computer Science and Technology** · 2022–2026
+
 ## Focus Areas
 
 ### AI for Science
