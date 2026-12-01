@@ -1,34 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
   <title id="title">Jiusheng — AI for Science</title>
-  <desc id="desc">A minimal dark blue banner with scientific network motifs and the words AI for Science, Research Automation, Traceable Agent Workflows, and Python.</desc>
+  <desc id="desc">A restrained editorial banner for AI for Science, research automation, and evidence-traceable systems.</desc>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#07111f"/>
-      <stop offset="0.55" stop-color="#0f2740"/>
-      <stop offset="1" stop-color="#10354a"/>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d14"/>
+      <stop offset="1" stop-color="#101c26"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#38bdf8"/>
-      <stop offset="1" stop-color="#2dd4bf"/>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#5eead4"/>
     </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#94a3b8" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
     <radialGradient id="glow">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity=".22"/>
-      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="0" stop-color="#67e8f9" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#67e8f9" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
-  <circle cx="1030" cy="72" r="250" fill="url(#glow)"/>
-  <g fill="none" stroke="#7dd3fc" stroke-opacity=".22" stroke-width="1.5">
-    <path d="M850 72l94 48 104-25 86 72-76 79-121-12-96 61"/>
-    <path d="M944 120l-7 114m111-139l10 151m-217 49l96-61 121 12"/>
-    <circle cx="850" cy="72" r="7"/><circle cx="944" cy="120" r="8"/>
-    <circle cx="1048" cy="95" r="6"/><circle cx="1134" cy="167" r="8"/>
-    <circle cx="1058" cy="246" r="7"/><circle cx="937" cy="234" r="9"/>
-    <circle cx="841" cy="295" r="6"/>
+
+  <rect width="1200" height="260" rx="18" fill="url(#background)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
+
+  <g transform="translate(72 48)">
+    <text x="0" y="0" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="600" letter-spacing="2.6">JIUSHENG2608  /  RESEARCH &amp; ENGINEERING</text>
+    <text x="0" y="68" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="650" letter-spacing="-1.5">AI for Science</text>
+    <rect x="0" y="91" width="62" height="3" rx="1.5" fill="url(#line)"/>
+    <text x="0" y="137" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="19" letter-spacing=".2">Research automation · Evidence-traceable agents · Python</text>
   </g>
-  <rect x="72" y="61" width="92" height="5" rx="2.5" fill="url(#accent)"/>
-  <text x="72" y="132" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="-.8">Jiusheng</text>
-  <text x="72" y="180" fill="#7dd3fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="27" font-weight="600">AI for Science · Research Automation</text>
-  <text x="72" y="226" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20">Traceable Agent Workflows · Python</text>
-  <text x="72" y="287" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing=".4">EVIDENCE  /  REPRODUCIBILITY  /  OPEN RESEARCH</text>
+
+  <g transform="translate(1010 130)" fill="none">
+    <circle r="150" fill="url(#glow)" stroke="none"/>
+    <circle r="84" stroke="#67e8f9" stroke-opacity=".17" stroke-width="1"/>
+    <circle r="54" stroke="#5eead4" stroke-opacity=".24" stroke-width="1"/>
+    <circle r="22" stroke="#e2e8f0" stroke-opacity=".32" stroke-width="1"/>
+    <path d="M-120 34C-64-14 25-32 112-7" stroke="#67e8f9" stroke-opacity=".28" stroke-width="1.2"/>
+    <circle cx="-62" cy="3" r="4" fill="#67e8f9" fill-opacity=".8" stroke="none"/>
+    <circle cx="49" cy="-19" r="3" fill="#5eead4" fill-opacity=".85" stroke="none"/>
+    <circle r="5" fill="#f8fafc" stroke="none"/>
+  </g>
+
+  <rect x="0" y="258" width="1200" height="2" fill="url(#line)" opacity=".75"/>
 </svg>
+
